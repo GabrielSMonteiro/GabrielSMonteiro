@@ -5,6 +5,9 @@ Estudante de Engenharia de Software na **Universidade de Brasília (UnB)**, com 
 Fui Diretor de Relações Institucionais na **EletronJun** liderando uma equipe de 8 pessoas, atuo como Tutor de Cálculo 1 no Programa Elos e trabalho como desenvolvedor freelancer em projetos web, mobile e automação de processos.
 
 <p align="left">
+  <a href="https://gabrielmonteiro.me">
+    <img src="https://img.shields.io/badge/Portfolio-C85226?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
   <a href="https://www.linkedin.com/in/gabrielsantosmonteiro/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
